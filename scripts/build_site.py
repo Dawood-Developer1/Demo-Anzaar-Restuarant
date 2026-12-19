@@ -2,11 +2,27 @@
 """Build the archived Anzaar website into a GitHub Pages-ready directory."""
 
 import argparse
+import re
 from pathlib import Path
 from zipfile import ZipFile
 
 
 ARCHIVE_ROOT = "stitch_anzaar_luxury_rooftop_dining_website"
+IMAGE_BY_TITLE = {
+    "Mutton Seekh Kabab": "image_4.png",
+    "Chicken Malai Boti": "image_5.png",
+    "Chicken White Karahi": "image_3.png",
+    "Chicken White Karahi (Full)": "image_3.png",
+    "Special Mutton Biryani": "image_10.png",
+    "Biryani & Chinese Specialties": "image_10.png",
+    "Tarragon Chicken Steak": "image_7.png",
+    "Alfredo Fettuccine": "image_6.png",
+    "Anzaar Special Pizza": "image_8.png",
+    "Anzaar Special Pizza (Large)": "image_8.png",
+    "Evening Rooftop Terrace": "image_1.png",
+    "Main Dining Room": "image_2.png",
+    "Family Celebration Table": "image_9.png",
+}
 PAGES = {
     "home_anzaar_restaurant": ("home", "Home.html"),
     "menu_anzaar_restaurant": ("menu", "Menu.html"),
@@ -16,6 +32,19 @@ PAGES = {
     "order_online_anzaar_restaurant": ("order", "OrderOnline.html"),
     "contact_anzaar_restaurant": ("contact", "Contact.html"),
 }
+
+
+def localize_remote_images(html: str) -> str:
+    localized_lines = []
+    for line in html.splitlines(keepends=True):
+        if "https://lh3.googleusercontent.com/aida/" in line:
+            title_match = re.search(r"(?:name|title): '([^']+)'", line)
+            if not title_match or title_match.group(1) not in IMAGE_BY_TITLE:
+                raise ValueError(f"No local image mapping for remote image: {line.strip()}")
+            local_path = f"../home/images/{IMAGE_BY_TITLE[title_match.group(1)]}"
+            line = re.sub(r"https://lh3\.googleusercontent\.com/aida/[^']+", local_path, line)
+        localized_lines.append(line)
+    return "".join(localized_lines)
 
 
 def build_site(archive: Path, output: Path) -> None:
@@ -29,7 +58,8 @@ def build_site(archive: Path, output: Path) -> None:
             html_path = f"{page_prefix}/code.html"
             target_dir = output / route
             target_dir.mkdir(parents=True, exist_ok=True)
-            (target_dir / filename).write_bytes(source.read(html_path))
+            html = source.read(html_path).decode("utf-8")
+            (target_dir / filename).write_text(localize_remote_images(html), encoding="utf-8")
 
             for image in source.namelist():
                 image_prefix = f"{page_prefix}/images/"
