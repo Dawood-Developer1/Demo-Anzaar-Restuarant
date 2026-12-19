@@ -1,0 +1,631 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Anzaar Restaurant | Elevated Rooftop Dining in Daska</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-charcoal': '#171717',
+        'warm-black': '#22201E',
+        'champagne-gold': '#C6A36B',
+        'warm-ivory': '#F8F5EF',
+        'soft-white': '#F5F3EF',
+        'primary': '#171717',
+        'on-primary': '#F5F3EF',
+        'secondary': '#22201E',
+        'on-secondary': '#F5F3EF',
+        'accent': '#C6A36B',
+        'on-accent': '#171717',
+        'accent-muted': '#765A29',
+        'on-accent-muted': '#F8F5EF',
+        'surface': '#F8F5EF',
+        'on-surface': '#171717',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'surface-dark': '#171717',
+        'on-surface-dark': '#F5F3EF',
+        'surface-dark-elevated': '#22201E',
+        'on-surface-dark-elevated': '#F5F3EF',
+        'on-surface-muted': '#5F5E5A',
+        'on-surface-dark-muted': '#ADABA6',
+        'outline': '#C9C6C1',
+        'outline-dark': '#32302E',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '25px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Sticky Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface-dark text-on-surface-dark border-b border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-accent">Daska • Rooftop Dining</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Home.html" aria-current="page" class="font-label text-label-md uppercase tracking-widest text-accent border-b border-accent pb-1">Home</a>
+        <a href="../about/About.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Reservations</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../order/OrderOnline.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2.5 bg-accent text-on-accent rounded-sm font-label text-label-md uppercase tracking-wider transition-colors duration-state-change hover:bg-champagne-gold/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+          <span data-design-text-token="label-md">Order Online</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-dark text-on-surface-dark hover:border-accent">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-dark-elevated border-t border-outline-dark px-gutter-lg py-gutter-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+        <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg uppercase tracking-widest text-accent">Home</a>
+        <a href="../about/About.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Reservations</a>
+        <a href="../order/OrderOnline.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Order Online</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Screen Cinematic Hero -->
+    <section class="relative min-h-[1024px] flex items-end bg-surface-dark text-on-surface-dark overflow-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <img src="../images/image_1.png" alt="Anzaar Restaurant rooftop dining terrace at dusk with warm ambient lighting and traditional cuisine" class="absolute inset-0 w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-midnight-charcoal via-midnight-charcoal/70 to-midnight-charcoal/35" aria-hidden="true"></div>
+
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-lg py-section-lg">
+        <div class="max-w-2xl flex flex-col gap-gutter-lg">
+          <p data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">
+            College Road, Daska • Rooftop &amp; Indoor Dining
+          </p>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-dark text-balance">
+            An Experience Beyond Dining.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark/90 text-pretty max-w-xl">
+            Discover exceptional flavours, refined ambiance and unforgettable moments at Anzaar Restaurant.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../menu/Menu.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-3.5 bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-champagne-gold/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+              <span data-design-text-token="label-lg">Explore Our Menu</span>
+            </a>
+            <a href="../reservations/Reservations.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-3.5 bg-transparent text-on-surface-dark border border-on-surface-dark/50 rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:border-accent hover:text-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+              <span data-design-text-token="label-lg">Reserve Your Table</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Introduction -->
+    <section class="py-section-lg px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">Elevated Dining</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+            Traditional Flavors &amp; Continental Delights in the Heart of Daska
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-muted text-pretty">
+            Situated on College Road in Jalalpur Ghumman, Anzaar Restaurant brings together charcoal-fired Pakistani classics, vibrant Chinese wok dishes, and plated Continental steaks in a calm, contemporary setting.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+            Whether you are gathering with family under the open evening sky or hosting a quiet dinner indoors, every table is prepared with unhurried hospitality.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="../about/About.html" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-primary pb-1 hover:text-accent-muted hover:border-accent-muted transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Read Our Story</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="aspect-[16/10] rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_2.png" alt="Warm black wood paneling and soft ambient lighting inside Anzaar Restaurant" class="w-full h-full object-cover">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Dining Experiences -->
+    <section class="py-section px-gutter-lg bg-surface-container-low border-y border-outline">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">Four Culinary Worlds</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Signature Dining Experiences
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <div class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-[24px] text-accent-muted" aria-hidden="true">local_fire_department</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Pakistani Cuisine</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+              Slow-simmered karahis, aromatic handis, and live charcoal BBQ skewers crafted with whole spices.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-[24px] text-accent-muted" aria-hidden="true">ramen_dining</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Chinese Specialties</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+              Wok-tossed chow mein, savory gravies, and crisp appetizers balanced for shared family tables.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-[24px] text-accent-muted" aria-hidden="true">restaurant</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Continental Dishes</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+              Char-grilled chicken steaks, velvety herb sauces, and creamy fettuccine plated to order.
+            </p>
+          </div>
+          <div class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <span class="material-symbols-outlined text-[24px] text-accent-muted" aria-hidden="true">local_pizza</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Premium Fast Food</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+              Hand-stretched house pizzas, gourmet burgers, and toasted club sandwiches made fresh.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Dishes -->
+    <section class="py-section-lg px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">From Our Kitchen</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Signature Dishes
+            </h2>
+          </div>
+          <a href="../menu/Menu.html" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-primary pb-1 hover:text-accent-muted hover:border-accent-muted transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View Full Menu</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_3.png" alt="Chicken White Karahi garnished with ginger and green chilies" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Chicken White Karahi</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Karahi</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Tender bone-in chicken simmered in a velvety cream, black pepper, and green chili reduction.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_4.png" alt="Mutton Seekh Kabab served on a sizzling platter with mint chutney" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Mutton Seekh Kabab</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">BBQ</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Hand-minced mutton skewers seasoned with roasted cumin and fresh herbs, seared over glowing coals.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_5.png" alt="Chicken Malai Boti with delicate charcoal sear" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Chicken Malai Boti</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">BBQ</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Boneless chicken morsels marinated in cream, cardamom, and white pepper for a melt-in-mouth finish.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_6.png" alt="Alfredo Fettuccine pasta topped with char-grilled chicken and parmesan" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Alfredo Fettuccine</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Pasta</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Ribbons of fettuccine folded into a rich parmesan garlic cream sauce with sliced grilled chicken.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_7.png" alt="Tarragon Chicken Steak with creamy herb sauce and roasted vegetables" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Tarragon Chicken Steak</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Continental</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Char-grilled chicken fillet finished with aromatic tarragon cream, baby potatoes, and sautéed greens.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col h-full">
+            <div class="aspect-[4/3] bg-surface-container overflow-hidden">
+              <img src="../images/image_8.png" alt="Anzaar Special Pizza with golden blistered crust" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Anzaar Special Pizza</h3>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">House Pizza</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+                Hand-stretched crust layered with house tomato sauce, mozzarella, spiced chicken, peppers, and olives.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef's Selections (Atmospheric Dark Band) -->
+    <section class="py-section-lg px-gutter-lg bg-surface-dark text-on-surface-dark">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Curated Evening Plates</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface-dark text-balance">
+            Chef&#39;s Selections
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+            A focused pairing of our kitchen&#39;s most requested dishes across Pakistani, Continental, and Chinese traditions.
+          </p>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-accent">
+            Sample PKR prices shown for demonstration; confirm final pricing with restaurant management.
+          </p>
+        </div>
+
+        <div class="lg:col-span-7 flex flex-col divide-y divide-outline-dark border-y border-outline-dark">
+          <div class="py-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dark">Chicken White Karahi (Full)</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted">Traditional wok-cooked creamy karahi with crushed black pepper and fresh ginger.</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-accent tabular-nums shrink-0">PKR 2,450</span>
+          </div>
+          <div class="py-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dark">Tarragon Chicken Steak</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted">Grilled fillet with velvety tarragon reduction, herb mash, and seasonal vegetables.</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-accent tabular-nums shrink-0">PKR 1,850</span>
+          </div>
+          <div class="py-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dark">Mutton Seekh Kabab Platter</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted">Charcoal-grilled skewers served with mint raita and tandoori naan.</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-accent tabular-nums shrink-0">PKR 1,450</span>
+          </div>
+          <div class="py-gutter-lg flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface-dark">Alfredo Fettuccine</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted">Parmesan cream pasta crowned with sliced char-grilled chicken.</p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-accent tabular-nums shrink-0">PKR 1,550</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dining Atmosphere & Special Occasions -->
+    <section class="py-section-lg px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 order-2 lg:order-1">
+          <div class="aspect-[4/3] rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_9.png" alt="Elegant family and celebration dining table at Anzaar Restaurant" class="w-full h-full object-cover">
+          </div>
+        </div>
+        <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">Atmosphere &amp; Gatherings</span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Crafted for Every Special Occasion
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted text-pretty">
+              From open-air rooftop evenings to quiet family booths indoors, our spaces welcome intimate dinners and milestone celebrations alike.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div class="bg-surface-container-low border border-outline rounded-md p-gutter-md">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Birthday Celebrations</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Thoughtful table setups for memorable milestone evenings.</p>
+            </div>
+            <div class="bg-surface-container-low border border-outline rounded-md p-gutter-md">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Family Dinners</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Comfortable, spacious seating for multi-generational dining.</p>
+            </div>
+            <div class="bg-surface-container-low border border-outline rounded-md p-gutter-md">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Engagement Celebrations</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Refined rooftop ambiance tailored for intimate family milestones.</p>
+            </div>
+            <div class="bg-surface-container-low border border-outline rounded-md p-gutter-md">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface mb-1">Group Gatherings</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Shared platters and coordinated service for friends and colleagues.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sample Guest Impressions -->
+    <section class="py-section px-gutter-lg bg-surface-container-low border-y border-outline">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">Guest Voices</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Dining Impressions
+            </h2>
+          </div>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">
+            Sample placeholder content — replace with verified guest reviews.
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <blockquote class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              &#34;The rooftop atmosphere in the evening feels calm and welcoming, and the Chicken White Karahi paired with fresh naan was a standout for our family.&#34;
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sample Guest — Family Dinner</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Sample</span>
+            </footer>
+          </blockquote>
+          <blockquote class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              &#34;Having both authentic BBQ and well-prepared Continental steaks on one menu made it easy for our whole group to order what they love.&#34;
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sample Guest — Group Gathering</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Sample</span>
+            </footer>
+          </blockquote>
+          <blockquote class="bg-surface border border-outline rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+              &#34;Attentive service and a refined interior setting right here in Daska. We especially enjoyed the Tarragon Chicken Steak.&#34;
+            </p>
+            <footer class="pt-gutter-sm border-t border-outline flex items-center justify-between">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sample Guest — Evening Dining</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-accent-muted">Sample</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram-Inspired Gallery Strip -->
+    <section class="py-section px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent-muted">Visual Journal</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Moments at Anzaar
+            </h2>
+          </div>
+          <a href="../gallery/Gallery.html" class="inline-flex items-center gap-gutter-sm font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-primary pb-1 hover:text-accent-muted hover:border-accent-muted transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Open Full Gallery</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <a href="../gallery/Gallery.html" class="group aspect-square rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_1.png" alt="Rooftop terrace evening view" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+          </a>
+          <a href="../gallery/Gallery.html" class="group aspect-square rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_4.png" alt="Charcoal-grilled Mutton Seekh Kabab" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+          </a>
+          <a href="../gallery/Gallery.html" class="group aspect-square rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_10.png" alt="Biryani and Chinese specialties" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+          </a>
+          <a href="../gallery/Gallery.html" class="group aspect-square rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_7.png" alt="Tarragon Chicken Steak" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation CTA -->
+    <section class="py-section-lg px-gutter-lg bg-surface-dark-elevated text-on-surface-dark border-t border-outline-dark">
+      <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Dine With Us</span>
+        <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-dark">
+          Your Table Awaits.
+        </h2>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted text-pretty">
+          Plan an evening on the rooftop or reserve indoor family seating at Anzaar Restaurant, College Road, Daska.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="../reservations/Reservations.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-3.5 bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change hover:bg-champagne-gold/90">
+            <span data-design-text-token="label-lg">Reserve Your Table</span>
+          </a>
+          <a href="tel:+923314333355" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 border border-outline-dark text-on-surface-dark rounded-sm font-label text-label-lg uppercase tracking-wider hover:border-accent hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">+92 331 4333355</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-dark text-on-surface-dark border-t border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR RESTAURANT</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted text-pretty">
+          Elevated Dining, Traditional Flavors &amp; Continental Delights. A modern multi-cuisine rooftop dining destination in Daska.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Visit &amp; Call</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">
+          College Road, Jalalpur Ghumman, Daska, 51010, Punjab, Pakistan
+        </p>
+        <a href="tel:+923314333355" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-dark hover:text-accent transition-colors duration-state-change">+92 331 4333355</a>
+        <a href="https://wa.me/923314333555" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-accent hover:underline">Message on WhatsApp</a>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Explore</h3>
+        <nav aria-label="Footer navigation" class="grid grid-cols-2 gap-gutter-xs">
+          <a href="../home/Home.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Home</a>
+          <a href="../about/About.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">About Us</a>
+          <a href="../menu/Menu.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Menu</a>
+          <a href="../gallery/Gallery.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Gallery</a>
+          <a href="../reservations/Reservations.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Reservations</a>
+          <a href="../order/OrderOnline.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Order Online</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Contact</a>
+        </nav>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Dining Services</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">
+          Dine-in • Takeaway • Delivery
+        </p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">
+          Sample hours &amp; pricing shown for website concept review; verify all operational details with the restaurant.
+        </p>
+      </div>
+    </div>
+    <div class="border-t border-outline-dark px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-dark-muted font-body text-body-sm">
+        <span>Anzaar Restaurant — Website Concept Proposal</span>
+        <span>Daska, Punjab, Pakistan</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) {
+            drawer.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          } else {
+            drawer.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

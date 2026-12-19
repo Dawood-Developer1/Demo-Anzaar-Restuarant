@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservations — Anzaar Restaurant | Reserve Your Table</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-charcoal': '#171717',
+        'warm-black': '#22201E',
+        'champagne-gold': '#C6A36B',
+        'warm-ivory': '#F8F5EF',
+        'soft-white': '#F5F3EF',
+        'primary': '#171717',
+        'on-primary': '#F5F3EF',
+        'secondary': '#22201E',
+        'on-secondary': '#F5F3EF',
+        'accent': '#C6A36B',
+        'on-accent': '#171717',
+        'accent-muted': '#765A29',
+        'on-accent-muted': '#F8F5EF',
+        'surface': '#F8F5EF',
+        'on-surface': '#171717',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'surface-dark': '#171717',
+        'on-surface-dark': '#F5F3EF',
+        'surface-dark-elevated': '#22201E',
+        'on-surface-dark-elevated': '#F5F3EF',
+        'on-surface-muted': '#5F5E5A',
+        'on-surface-dark-muted': '#ADABA6',
+        'outline': '#C9C6C1',
+        'outline-dark': '#32302E',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '25px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Sticky Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface-dark text-on-surface-dark border-b border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-accent">Daska • Rooftop Dining</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Home.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Home</a>
+        <a href="../about/About.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Gallery</a>
+        <a href="../reservations/Reservations.html" aria-current="page" class="font-label text-label-md uppercase tracking-widest text-accent border-b border-accent pb-1">Reservations</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../order/OrderOnline.html" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2.5 bg-accent text-on-accent rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-champagne-gold/90 transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Order Online</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-dark text-on-surface-dark hover:border-accent">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-dark-elevated border-t border-outline-dark px-gutter-lg py-gutter-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+        <a href="../home/Home.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Home</a>
+        <a href="../about/About.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Gallery</a>
+        <a href="../reservations/Reservations.html" aria-current="page" class="font-label text-label-lg uppercase tracking-widest text-accent">Reservations</a>
+        <a href="../order/OrderOnline.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Order Online</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="bg-surface-dark text-on-surface-dark py-section px-gutter-lg border-b border-outline-dark">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-md">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Table Booking</span>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-dark">
+          Reservations
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted max-w-2xl text-pretty">
+          Plan an evening on our rooftop terrace or reserve a quiet family table indoors at Anzaar Restaurant.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-section-lg px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Reservation Form -->
+        <div class="lg:col-span-7 bg-surface-container-low border border-outline rounded-md p-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="bg-surface border border-outline rounded-sm p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-[20px] text-accent-muted shrink-0 mt-0.5" aria-hidden="true">info</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted text-pretty">
+              <strong>Demonstration Interface:</strong> This reservation form previews how guest requests work. Submissions are not live-confirmed or sent to Anzaar Restaurant.
+            </p>
+          </div>
+
+          <form id="reservation-form" novalidate class="flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Full Name *</span>
+                <input id="res-name" type="text" required placeholder="e.g. Tariq Mahmood" class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Phone Number *</span>
+                <input id="res-phone" type="tel" inputmode="tel" required placeholder="+92 300 0000000" class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Number of Guests *</span>
+                <select id="res-guests" required class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8 Guests">8 Guests</option>
+                  <option value="10+ Guests (Group)">10+ Guests (Group)</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Reservation Date *</span>
+                <input id="res-date" type="date" required class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Preferred Time *</span>
+                <select id="res-time" required class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <option value="6:30 PM (Early Evening)">6:30 PM</option>
+                  <option value="7:30 PM (Dinner)" selected>7:30 PM</option>
+                  <option value="8:30 PM (Prime Dinner)">8:30 PM</option>
+                  <option value="9:30 PM (Late Dinner)">9:30 PM</option>
+                  <option value="10:30 PM">10:30 PM</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-on-surface">Special Requests</span>
+              <textarea id="res-notes" rows="4" placeholder="Rooftop seating preference, birthday setup, high chair, or dietary notes..." class="w-full px-gutter-md py-3 bg-surface border border-outline rounded-sm font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none"></textarea>
+            </label>
+
+            <div id="res-error" hidden role="alert" class="p-gutter-md bg-error/10 border border-error rounded-sm font-body text-body-sm text-error">
+              Please fill in your Full Name, Phone Number, and Reservation Date to preview your request.
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-3.5 bg-accent text-on-accent rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-champagne-gold/90 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Request a Reservation</span>
+              </button>
+
+              <a id="res-whatsapp-link" href="https://wa.me/923314333355?text=Hello%20Anzaar%20Restaurant%2C%20I%20would%20like%20to%20inquire%20about%20a%20table%20reservation." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 border border-primary text-on-surface rounded-sm font-label text-label-lg uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Reserve via WhatsApp</span>
+              </a>
+            </div>
+          </form>
+
+          <!-- Demo Confirmation Preview -->
+          <div id="res-success" hidden class="bg-surface border border-accent-muted rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-success">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">check_circle</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Demo Request Previewed</h2>
+            </div>
+            <p id="res-summary" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted"></p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-accent-muted">
+              Reminder: This is a frontend demonstration only. No reservation has been transmitted or confirmed.
+            </p>
+          </div>
+        </div>
+
+        <!-- Side Information Panel -->
+        <aside class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="aspect-[16/10] rounded-md overflow-hidden border border-outline bg-surface-container">
+            <img src="../images/image_1.png" alt="Evening table setup at Anzaar Restaurant" class="w-full h-full object-cover">
+          </div>
+
+          <div class="bg-surface-dark text-on-surface-dark rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Direct Assistance</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface-dark">
+              Planning a Family Gathering?
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-dark-muted text-pretty">
+              For birthday celebrations, engagement dinners, or larger group seating on the rooftop, reach our hospitality desk directly by phone or WhatsApp.
+            </p>
+            <div class="pt-gutter-sm border-t border-outline-dark flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-dark-muted">Phone &amp; WhatsApp</span>
+              <a href="tel:+923314333355" data-design-text-token="mono-md" class="font-mono text-mono-md text-accent hover:underline">+92 331 4333355</a>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-dark-muted">Location</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">College Road, Jalalpur Ghumman, Daska, 51010, Punjab, Pakistan</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-dark text-on-surface-dark border-t border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR RESTAURANT</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted text-pretty">Elevated Dining, Traditional Flavors &amp; Continental Delights. A modern multi-cuisine rooftop dining destination in Daska.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Visit &amp; Call</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">College Road, Jalalpur Ghumman, Daska, 51010, Punjab, Pakistan</p>
+        <a href="tel:+923314333355" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-dark hover:text-accent">+92 331 4333355</a>
+        <a href="https://wa.me/923314333355" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-accent hover:underline">Message on WhatsApp</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Explore</h3>
+        <nav aria-label="Footer navigation" class="grid grid-cols-2 gap-gutter-xs">
+          <a href="../home/Home.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Home</a>
+          <a href="../about/About.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">About Us</a>
+          <a href="../menu/Menu.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Menu</a>
+          <a href="../gallery/Gallery.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Gallery</a>
+          <a href="../reservations/Reservations.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Reservations</a>
+          <a href="../order/OrderOnline.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Order Online</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Contact</a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Dining Services</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Dine-in • Takeaway • Delivery</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Sample hours &amp; pricing shown for website concept review; verify all operational details with the restaurant.</p>
+      </div>
+    </div>
+    <div class="border-t border-outline-dark px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-dark-muted font-body text-body-sm">
+        <span>Anzaar Restaurant — Website Concept Proposal</span>
+        <span>Daska, Punjab, Pakistan</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+          else { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+        });
+      }
+
+      const form = document.getElementById('reservation-form');
+      const errEl = document.getElementById('res-error');
+      const okEl = document.getElementById('res-success');
+      const summaryEl = document.getElementById('res-summary');
+      const waLink = document.getElementById('res-whatsapp-link');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const name = document.getElementById('res-name').value.trim();
+        const phone = document.getElementById('res-phone').value.trim();
+        const guests = document.getElementById('res-guests').value;
+        const date = document.getElementById('res-date').value;
+        const time = document.getElementById('res-time').value;
+        const notes = document.getElementById('res-notes').value.trim();
+
+        if (!name || !phone || !date) {
+          errEl.removeAttribute('hidden');
+          okEl.setAttribute('hidden', '');
+          return;
+        }
+
+        errEl.setAttribute('hidden', '');
+        summaryEl.textContent = name + ' (' + phone + ') — ' + guests + ' on ' + date + ' at ' + time + (notes ? '. Notes: ' + notes : '.');
+        okEl.removeAttribute('hidden');
+
+        const msg = 'Hello Anzaar Restaurant, I would like to request a reservation for ' + guests + ' on ' + date + ' at ' + time + '. Name: ' + name + ', Phone: ' + phone + (notes ? ', Notes: ' + notes : '');
+        waLink.href = 'https://wa.me/923314333355?text=' + encodeURIComponent(msg);
+      });
+    })();
+  </script>
+
+
+</body></html>

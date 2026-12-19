@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Anzaar Restaurant | Rooftop, Interior &amp; Cuisine</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-charcoal': '#171717',
+        'warm-black': '#22201E',
+        'champagne-gold': '#C6A36B',
+        'warm-ivory': '#F8F5EF',
+        'soft-white': '#F5F3EF',
+        'primary': '#171717',
+        'on-primary': '#F5F3EF',
+        'secondary': '#22201E',
+        'on-secondary': '#F5F3EF',
+        'accent': '#C6A36B',
+        'on-accent': '#171717',
+        'accent-muted': '#765A29',
+        'on-accent-muted': '#F8F5EF',
+        'surface': '#F8F5EF',
+        'on-surface': '#171717',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'surface-dark': '#171717',
+        'on-surface-dark': '#F5F3EF',
+        'surface-dark-elevated': '#22201E',
+        'on-surface-dark-elevated': '#F5F3EF',
+        'on-surface-muted': '#5F5E5A',
+        'on-surface-dark-muted': '#ADABA6',
+        'outline': '#C9C6C1',
+        'outline-dark': '#32302E',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '25px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Sticky Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface-dark text-on-surface-dark border-b border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-accent">Daska • Rooftop Dining</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Home.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Home</a>
+        <a href="../about/About.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Menu</a>
+        <a href="../gallery/Gallery.html" aria-current="page" class="font-label text-label-md uppercase tracking-widest text-accent border-b border-accent pb-1">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Reservations</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../order/OrderOnline.html" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2.5 bg-accent text-on-accent rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-champagne-gold/90 transition-colors duration-state-change">
+          <span data-design-text-token="label-md">Order Online</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-dark text-on-surface-dark hover:border-accent">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-dark-elevated border-t border-outline-dark px-gutter-lg py-gutter-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+        <a href="../home/Home.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Home</a>
+        <a href="../about/About.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">About</a>
+        <a href="../menu/Menu.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Menu</a>
+        <a href="../gallery/Gallery.html" aria-current="page" class="font-label text-label-lg uppercase tracking-widest text-accent">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Reservations</a>
+        <a href="../order/OrderOnline.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Order Online</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Gallery Header -->
+    <section class="bg-surface-dark text-on-surface-dark py-section px-gutter-lg border-b border-outline-dark">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-md">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Visual Showcase</span>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-dark">
+          Gallery
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted max-w-2xl text-pretty">
+          Explore the rooftop atmosphere, indoor dining spaces, and signature plates at Anzaar Restaurant. Click any photograph to open the full-screen viewer.
+        </p>
+      </div>
+    </section>
+
+    <!-- Category Filters -->
+    <section class="bg-surface border-b border-outline px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto">
+        <div id="gallery-tabs" role="tablist" aria-label="Gallery categories" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <!-- Populated by script -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Gallery Grid -->
+    <section class="py-section px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto">
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg">
+          <!-- Populated by script -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox Viewer -->
+  <div id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full-screen image viewer" class="fixed inset-0 z-50 bg-midnight-charcoal/95 text-on-surface-dark flex flex-col justify-between p-gutter-lg">
+    <div class="flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span id="lightbox-cat" class="font-label text-label-sm uppercase tracking-widest text-accent">Category</span>
+        <h2 id="lightbox-title" class="font-headline text-headline-md text-on-surface-dark">Title</h2>
+      </div>
+      <button id="lightbox-close" type="button" aria-label="Close viewer" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-dark text-on-surface-dark hover:border-accent hover:text-accent">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <div class="flex-1 flex items-center justify-center py-gutter-lg overflow-hidden">
+      <img id="lightbox-img" src alt class="max-h-[768px] max-w-full object-contain rounded-md border border-outline-dark" data-stitch-vh="max-h-[768px]===max-h-[75vh]">
+    </div>
+
+    <div class="flex items-center justify-between">
+      <button id="lightbox-prev" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 border border-outline-dark rounded-sm font-label text-label-md uppercase tracking-wider hover:border-accent hover:text-accent">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Previous</span>
+      </button>
+      <span id="lightbox-counter" class="font-mono text-mono-md text-on-surface-dark-muted tabular-nums">1 / 10</span>
+      <button id="lightbox-next" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 border border-outline-dark rounded-sm font-label text-label-md uppercase tracking-wider hover:border-accent hover:text-accent">
+        <span>Next</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-dark text-on-surface-dark border-t border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR RESTAURANT</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted text-pretty">Elevated Dining, Traditional Flavors &amp; Continental Delights. A modern multi-cuisine rooftop dining destination in Daska.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Visit &amp; Call</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">College Road, Jalalpur Ghumman, Daska, 51010, Punjab, Pakistan</p>
+        <a href="tel:+923314333355" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-dark hover:text-accent">+92 331 4333355</a>
+        <a href="https://wa.me/923314333555" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-accent hover:underline">Message on WhatsApp</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Explore</h3>
+        <nav aria-label="Footer navigation" class="grid grid-cols-2 gap-gutter-xs">
+          <a href="../home/Home.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Home</a>
+          <a href="../about/About.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">About Us</a>
+          <a href="../menu/Menu.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Menu</a>
+          <a href="../gallery/Gallery.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Gallery</a>
+          <a href="../reservations/Reservations.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Reservations</a>
+          <a href="../order/OrderOnline.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Order Online</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Contact</a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Dining Services</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Dine-in • Takeaway • Delivery</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Sample hours &amp; pricing shown for website concept review; verify all operational details with the restaurant.</p>
+      </div>
+    </div>
+    <div class="border-t border-outline-dark px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-dark-muted font-body text-body-sm">
+        <span>Anzaar Restaurant — Website Concept Proposal</span>
+        <span>Daska, Punjab, Pakistan</span>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="db446dd63d132791===../../images/rooftop_hero.jpg|||3f65e60649620c95===../../images/chicken_white_karahi.jpg|||5b678cb788a27535===../../images/mutton_seekh_kabab.jpg|||5117376bd697ea95===../../images/tarragon_steak.jpg|||3f105fe7a6e48f7a===../../images/interior_dining.jpg|||f5a18ba15c05023c===../../images/celebration_dining.jpg|||0bc45570860da8b0===../../images/chicken_malai_boti.jpg|||baa712463b7874d7===../../images/alfredo_fettuccine.jpg|||8cd1de62415ef8a5===../../images/anzaar_special_pizza.jpg|||1758edb7422218c3===../../images/chinese_biryani_feast.jpg">
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+          else { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+        });
+      }
+
+      const categories = ['All', 'Signature Dishes', 'Pakistani BBQ', 'Continental Cuisine', 'Restaurant Interior', 'Rooftop Dining', 'Celebrations'];
+      const photos = [
+        { src: '../images/image_1.png', title: 'Evening Rooftop Terrace', cat: 'Rooftop Dining' },
+        { src: '../images/image_3.png', title: 'Chicken White Karahi', cat: 'Signature Dishes' },
+        { src: '../images/image_4.png', title: 'Mutton Seekh Kabab', cat: 'Pakistani BBQ' },
+        { src: '../images/image_7.png', title: 'Tarragon Chicken Steak', cat: 'Continental Cuisine' },
+        { src: '../images/image_2.png', title: 'Main Dining Room', cat: 'Restaurant Interior' },
+        { src: '../images/image_9.png', title: 'Family Celebration Table', cat: 'Celebrations' },
+        { src: '../images/image_5.png', title: 'Chicken Malai Boti', cat: 'Pakistani BBQ' },
+        { src: '../images/image_6.png', title: 'Alfredo Fettuccine', cat: 'Continental Cuisine' },
+        { src: '../images/image_8.png', title: 'Anzaar Special Pizza', cat: 'Signature Dishes' },
+        { src: '../images/image_10.png', title: 'Biryani & Chinese Specialties', cat: 'Signature Dishes' }
+      ];
+
+      let activeCat = 'All';
+      let currentList = photos.slice();
+      let currentIdx = 0;
+
+      const tabsEl = document.getElementById('gallery-tabs');
+      const gridEl = document.getElementById('gallery-grid');
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightbox-img');
+      const lbTitle = document.getElementById('lightbox-title');
+      const lbCat = document.getElementById('lightbox-cat');
+      const lbCounter = document.getElementById('lightbox-counter');
+
+      function renderTabs() {
+        tabsEl.innerHTML = '';
+        categories.forEach(function (cat) {
+          const btn = document.createElement('button');
+          const selected = cat === activeCat;
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', selected ? 'true' : 'false');
+          btn.className = selected
+            ? 'shrink-0 px-gutter-md py-2 rounded-sm bg-primary text-on-primary font-label text-label-md uppercase tracking-wider'
+            : 'shrink-0 px-gutter-md py-2 rounded-sm bg-surface-container-low text-on-surface-muted hover:text-on-surface font-label text-label-md uppercase tracking-wider';
+          btn.textContent = cat;
+          btn.addEventListener('click', function () {
+            activeCat = cat;
+            renderTabs();
+            renderGrid();
+          });
+          tabsEl.appendChild(btn);
+        });
+      }
+
+      function openLightbox(index) {
+        currentIdx = index;
+        const item = currentList[currentIdx];
+        lbImg.src = item.src;
+        lbImg.alt = item.title;
+        lbTitle.textContent = item.title;
+        lbCat.textContent = item.cat;
+        lbCounter.textContent = (currentIdx + 1) + ' / ' + currentList.length;
+        lightbox.removeAttribute('hidden');
+      }
+
+      function renderGrid() {
+        currentList = activeCat === 'All' ? photos.slice() : photos.filter(function (p) { return p.cat === activeCat; });
+        gridEl.innerHTML = '';
+        currentList.forEach(function (item, idx) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'group text-left bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary';
+          btn.innerHTML =
+            '<div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">' +
+              '<img src="' + item.src + '" alt="' + item.title + '" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]">' +
+            '</div>' +
+            '<div class="p-gutter-md flex items-center justify-between gap-gutter-sm w-full">' +
+              '<span class="font-headline text-headline-sm text-on-surface">' + item.title + '</span>' +
+              '<span class="font-label text-label-sm uppercase text-accent-muted">' + item.cat + '</span>' +
+            '</div>';
+          btn.addEventListener('click', function () { openLightbox(idx); });
+          gridEl.appendChild(btn);
+        });
+      }
+
+      document.getElementById('lightbox-close').addEventListener('click', function () { lightbox.setAttribute('hidden', ''); });
+      document.getElementById('lightbox-prev').addEventListener('click', function () {
+        openLightbox((currentIdx - 1 + currentList.length) % currentList.length);
+      });
+      document.getElementById('lightbox-next').addEventListener('click', function () {
+        openLightbox((currentIdx + 1) % currentList.length);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (lightbox.hasAttribute('hidden')) return;
+        if (e.key === 'Escape') lightbox.setAttribute('hidden', '');
+        if (e.key === 'ArrowLeft') openLightbox((currentIdx - 1 + currentList.length) % currentList.length);
+        if (e.key === 'ArrowRight') openLightbox((currentIdx + 1) % currentList.length);
+      });
+
+      renderTabs();
+      renderGrid();
+    })();
+  </script>
+
+
+</body></html>

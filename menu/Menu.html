@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Anzaar Restaurant | Pakistani, Chinese &amp; Continental</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'midnight-charcoal': '#171717',
+        'warm-black': '#22201E',
+        'champagne-gold': '#C6A36B',
+        'warm-ivory': '#F8F5EF',
+        'soft-white': '#F5F3EF',
+        'primary': '#171717',
+        'on-primary': '#F5F3EF',
+        'secondary': '#22201E',
+        'on-secondary': '#F5F3EF',
+        'accent': '#C6A36B',
+        'on-accent': '#171717',
+        'accent-muted': '#765A29',
+        'on-accent-muted': '#F8F5EF',
+        'surface': '#F8F5EF',
+        'on-surface': '#171717',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'surface-dark': '#171717',
+        'on-surface-dark': '#F5F3EF',
+        'surface-dark-elevated': '#22201E',
+        'on-surface-dark-elevated': '#F5F3EF',
+        'on-surface-muted': '#5F5E5A',
+        'on-surface-dark-muted': '#ADABA6',
+        'outline': '#C9C6C1',
+        'outline-dark': '#32302E',
+        'success': '#2E6F40',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '25px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '300ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Sticky Navigation Shell -->
+  <header class="sticky top-0 z-40 bg-surface-dark text-on-surface-dark border-b border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="../home/Home.html" class="flex flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest text-accent">Daska • Rooftop Dining</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../home/Home.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Home</a>
+        <a href="../about/About.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">About</a>
+        <a href="../menu/Menu.html" aria-current="page" class="font-label text-label-md uppercase tracking-widest text-accent border-b border-accent pb-1">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Reservations</a>
+        <a href="../contact/Contact.html" class="font-label text-label-md uppercase tracking-widest text-on-surface-dark-muted hover:text-on-surface-dark transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../order/OrderOnline.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center px-gutter-md py-2.5 bg-accent text-on-accent rounded-sm font-label text-label-md uppercase tracking-wider transition-colors duration-state-change hover:bg-champagne-gold/90">
+          <span data-design-text-token="label-md">Order Online</span>
+        </a>
+        <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-outline-dark text-on-surface-dark hover:border-accent">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" hidden class="lg:hidden bg-surface-dark-elevated border-t border-outline-dark px-gutter-lg py-gutter-lg">
+      <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
+        <a href="../home/Home.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Home</a>
+        <a href="../about/About.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">About</a>
+        <a href="../menu/Menu.html" aria-current="page" class="font-label text-label-lg uppercase tracking-widest text-accent">Menu</a>
+        <a href="../gallery/Gallery.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Gallery</a>
+        <a href="../reservations/Reservations.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Reservations</a>
+        <a href="../order/OrderOnline.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Order Online</a>
+        <a href="../contact/Contact.html" class="font-label text-label-lg uppercase tracking-widest text-on-surface-dark">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Menu Page Header -->
+    <section class="bg-surface-dark text-on-surface-dark py-section px-gutter-lg border-b border-outline-dark">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-md">
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Culinary Collection</span>
+        <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface-dark">
+          Our Menu
+        </h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-dark-muted max-w-2xl text-pretty">
+          From charcoal-fired Pakistani BBQ and traditional karahis to wok-seared Chinese and Continental steaks.
+        </p>
+        <div class="bg-surface-dark-elevated border border-outline-dark rounded-sm px-gutter-md py-gutter-sm inline-flex items-center gap-gutter-sm max-w-2xl">
+          <span class="material-symbols-outlined text-[18px] text-accent" aria-hidden="true">info</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">
+            Demo Menu Notice: Sample dish listings and PKR prices are illustrative placeholders requiring owner confirmation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Category Filter Controls -->
+    <section class="sticky top-20 z-30 bg-surface border-b border-outline px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto flex flex-col gap-gutter-md">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-full md:max-w-sm">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-muted absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="menu-search" type="search" placeholder="Search dishes, ingredients, or categories..." class="w-full pl-10 pr-gutter-md py-2.5 bg-surface-container-low border border-outline rounded-sm font-body text-body-md text-on-surface placeholder:text-on-surface-muted focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+          </label>
+          <div class="flex items-center justify-between md:justify-end gap-gutter-md">
+            <span id="menu-count" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-muted">Showing 32 dishes</span>
+            <a href="../order/OrderOnline.html" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 bg-primary text-on-primary rounded-sm font-label text-label-md uppercase tracking-wider hover:bg-secondary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shopping_bag</span>
+              <span data-design-text-token="label-md">Order Online</span>
+            </a>
+          </div>
+        </div>
+
+        <div id="category-tabs" role="tablist" aria-label="Menu categories" class="flex items-center gap-gutter-xs overflow-x-auto pb-1">
+          <!-- Populated by inline script -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Grid -->
+    <section class="py-section px-gutter-lg bg-surface">
+      <div class="max-w-7xl mx-auto">
+        <div id="menu-container" class="flex flex-col gap-section">
+          <!-- Populated by inline script -->
+        </div>
+        <div id="menu-empty" hidden class="py-section text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[36px] text-on-surface-muted" aria-hidden="true">search_off</span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">No matching dishes found</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-muted">Try clearing your search or selecting another category.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-surface-dark text-on-surface-dark border-t border-outline-dark">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-widest uppercase text-on-surface-dark">ANZAAR RESTAURANT</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted text-pretty">
+          Elevated Dining, Traditional Flavors &amp; Continental Delights. A modern multi-cuisine rooftop dining destination in Daska.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Visit &amp; Call</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">College Road, Jalalpur Ghumman, Daska, 51010, Punjab, Pakistan</p>
+        <a href="tel:+923314333355" data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-dark hover:text-accent">+92 331 4333355</a>
+        <a href="https://wa.me/923314333555" target="_blank" rel="noopener noreferrer" data-design-text-token="body-sm" class="font-body text-body-sm text-accent hover:underline">Message on WhatsApp</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Explore</h3>
+        <nav aria-label="Footer navigation" class="grid grid-cols-2 gap-gutter-xs">
+          <a href="../home/Home.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Home</a>
+          <a href="../about/About.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">About Us</a>
+          <a href="../menu/Menu.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Menu</a>
+          <a href="../gallery/Gallery.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Gallery</a>
+          <a href="../reservations/Reservations.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Reservations</a>
+          <a href="../order/OrderOnline.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Order Online</a>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-on-surface-dark-muted hover:text-on-surface-dark">Contact</a>
+        </nav>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-accent">Dining Services</h3>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Dine-in • Takeaway • Delivery</p>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-dark-muted">Sample hours &amp; pricing shown for website concept review; verify all operational details with the restaurant.</p>
+      </div>
+    </div>
+    <div class="border-t border-outline-dark px-gutter-lg py-gutter-md">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-dark-muted font-body text-body-sm">
+        <span>Anzaar Restaurant — Website Concept Proposal</span>
+        <span>Daska, Punjab, Pakistan</span>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="5b678cb788a27535===../../images/mutton_seekh_kabab.jpg|||0bc45570860da8b0===../../images/chicken_malai_boti.jpg|||3f65e60649620c95===../../images/chicken_white_karahi.jpg|||1758edb7422218c3===../../images/chinese_biryani_feast.jpg|||5117376bd697ea95===../../images/tarragon_steak.jpg|||baa712463b7874d7===../../images/alfredo_fettuccine.jpg|||8cd1de62415ef8a5===../../images/anzaar_special_pizza.jpg">
+    (function () {
+      const toggle = document.getElementById('mobile-menu-toggle');
+      const drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          const isOpen = !drawer.hasAttribute('hidden');
+          if (isOpen) { drawer.setAttribute('hidden', ''); toggle.setAttribute('aria-expanded', 'false'); }
+          else { drawer.removeAttribute('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
+        });
+      }
+
+      const categories = [
+        'All',
+        'Starters & Appetizers',
+        'Soups & Salads',
+        'Pakistani BBQ',
+        'Karahi & Handi',
+        'Rice & Biryani',
+        'Continental Steaks',
+        'Pasta',
+        'Burgers & Sandwiches',
+        'Pizza',
+        'Chinese Cuisine',
+        'Tandoor & Sides',
+        'Beverages & Mocktails',
+        'Shakes & Desserts'
+      ];
+
+      const menuItems = [
+        { name: 'Crispy Chicken Tenders', cat: 'Starters & Appetizers', price: 890, desc: 'Golden-fried chicken strips served with house honey mustard dip.' },
+        { name: 'Loaded Cheese Fries', cat: 'Starters & Appetizers', price: 650, desc: 'Crisp potato fries topped with warm cheddar sauce and jalapenos.' },
+        { name: 'Dynamite Chicken', cat: 'Starters & Appetizers', price: 1150, desc: 'Tempura chicken bites glazed in creamy spiced chili sauce.', tag: 'Popular' },
+        { name: 'Hot & Sour Soup', cat: 'Soups & Salads', price: 590, desc: 'Classic savory broth with shredded chicken, mushrooms, and black pepper.' },
+        { name: 'Anzaar Caesar Salad', cat: 'Soups & Salads', price: 850, desc: 'Crisp romaine, herb croutons, shaved parmesan, and grilled chicken.' },
+        { name: 'Mutton Seekh Kabab', cat: 'Pakistani BBQ', price: 1450, desc: 'Charcoal-grilled minced mutton skewers with roasted cumin and mint chutney.', tag: 'Signature', img: '../images/image_4.png' },
+        { name: 'Chicken Malai Boti', cat: 'Pakistani BBQ', price: 1290, desc: 'Cream-marinated boneless chicken cubes seared over glowing coals.', tag: 'Signature', img: '../images/image_5.png' },
+        { name: 'Chicken Tikka Boti', cat: 'Pakistani BBQ', price: 1190, desc: 'Spiced charcoal-roasted chicken boti served with fresh onion rings.' },
+        { name: 'Reshmi Kabab', cat: 'Pakistani BBQ', price: 1250, desc: 'Silky minced chicken skewers seasoned with green chilies and coriander.' },
+        { name: 'Chicken White Karahi (Full)', cat: 'Karahi & Handi', price: 2450, desc: 'Velvety cream, black pepper, and ginger karahi simmered to order.', tag: 'Signature', img: '../images/image_3.png' },
+        { name: 'Mutton Karahi (Full)', cat: 'Karahi & Handi', price: 3650, desc: 'Traditional tomato and green chili mutton karahi cooked in an iron wok.' },
+        { name: 'Chicken Makhni Handi', cat: 'Karahi & Handi', price: 1850, desc: 'Boneless chicken simmered in rich butter-tomato gravy in an earthen pot.', tag: 'Popular' },
+        { name: 'Special Mutton Biryani', cat: 'Rice & Biryani', price: 1350, desc: 'Fragrant basmati rice layered with spiced tender mutton and saffron.', tag: 'Popular', img: '../images/image_10.png' },
+        { name: 'Chicken Tikka Biryani', cat: 'Rice & Biryani', price: 1050, desc: 'Aromatic biryani rice crowned with smoky charcoal chicken tikka.' },
+        { name: 'Tarragon Chicken Steak', cat: 'Continental Steaks', price: 1850, desc: 'Char-grilled chicken fillet with creamy tarragon sauce and baby potatoes.', tag: 'Signature', img: '../images/image_7.png' },
+        { name: 'Black Pepper Steak', cat: 'Continental Steaks', price: 1890, desc: 'Juicy grilled fillet served with cracked peppercorn jus and sautéed greens.' },
+        { name: 'Alfredo Fettuccine', cat: 'Pasta', price: 1550, desc: 'Creamy parmesan fettuccine topped with sliced char-grilled chicken.', tag: 'Signature', img: '../images/image_6.png' },
+        { name: 'Penne Arrabbiata', cat: 'Pasta', price: 1350, desc: 'Penne tossed in garlic-chili tomato sauce with olives and herbs.' },
+        { name: 'Anzaar Crunch Burger', cat: 'Burgers & Sandwiches', price: 850, desc: 'Crispy chicken fillet, aged cheddar, lettuce, and house sauce on a brioche bun.' },
+        { name: 'Classic Club Sandwich', cat: 'Burgers & Sandwiches', price: 790, desc: 'Triple-decker toasted sandwich with grilled chicken, egg, and crisp fries.' },
+        { name: 'Anzaar Special Pizza (Large)', cat: 'Pizza', price: 1950, desc: 'Wood-fired crust with spiced chicken, mozzarella, bell peppers, and olives.', tag: 'Signature', img: '../images/image_8.png' },
+        { name: 'Chicken Fajita Pizza (Large)', cat: 'Pizza', price: 1850, desc: 'Fajita-seasoned chicken, caramelized onions, and melted mozzarella.' },
+        { name: 'Chicken Chow Mein', cat: 'Chinese Cuisine', price: 1190, desc: 'Wok-tossed noodles with marinated chicken strips and crisp vegetables.' },
+        { name: 'Chicken Manchurian & Fried Rice', cat: 'Chinese Cuisine', price: 1290, desc: 'Sweet-savory tomato-garlic gravy paired with egg fried rice.', tag: 'Popular' },
+        { name: 'Garlic Naan', cat: 'Tandoor & Sides', price: 150, desc: 'Tandoor-baked flatbread brushed with roasted garlic butter.' },
+        { name: 'Roghani Naan', cat: 'Tandoor & Sides', price: 130, desc: 'Soft sesame-topped naan baked fresh to order.' },
+        { name: 'Mint Margarita', cat: 'Beverages & Mocktails', price: 390, desc: 'Chilled crushed ice, fresh mint leaves, and zesty lime.' },
+        { name: 'Peach Iced Tea', cat: 'Beverages & Mocktails', price: 420, desc: 'Brewed black tea infused with ripe peach and citrus.' },
+        { name: 'Belgian Chocolate Shake', cat: 'Shakes & Desserts', price: 590, desc: 'Rich dark chocolate ice cream spun with chilled milk.' },
+        { name: 'Classic Shahi Kheer', cat: 'Shakes & Desserts', price: 450, desc: 'Slow-simmered cardamom rice pudding topped with pistachios.' }
+      ];
+
+      let activeCat = 'All';
+      let searchQuery = '';
+
+      const tabsEl = document.getElementById('category-tabs');
+      const containerEl = document.getElementById('menu-container');
+      const emptyEl = document.getElementById('menu-empty');
+      const countEl = document.getElementById('menu-count');
+      const searchEl = document.getElementById('menu-search');
+
+      function renderTabs() {
+        tabsEl.innerHTML = '';
+        categories.forEach(function (cat) {
+          const btn = document.createElement('button');
+          const isSelected = cat === activeCat;
+          btn.type = 'button';
+          btn.setAttribute('role', 'tab');
+          btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'shrink-0 px-gutter-md py-2 rounded-sm bg-primary text-on-primary font-label text-label-md uppercase tracking-wider transition-colors duration-state-change'
+            : 'shrink-0 px-gutter-md py-2 rounded-sm bg-surface-container-low text-on-surface-muted hover:text-on-surface hover:bg-surface-container font-label text-label-md uppercase tracking-wider transition-colors duration-state-change';
+          btn.textContent = cat;
+          btn.addEventListener('click', function () {
+            activeCat = cat;
+            renderTabs();
+            renderMenu();
+          });
+          tabsEl.appendChild(btn);
+        });
+      }
+
+      function renderMenu() {
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = menuItems.filter(function (item) {
+          const catMatch = activeCat === 'All' || item.cat === activeCat;
+          const qMatch = !q || item.name.toLowerCase().includes(q) || item.desc.toLowerCase().includes(q) || item.cat.toLowerCase().includes(q);
+          return catMatch && qMatch;
+        });
+
+        countEl.textContent = 'Showing ' + filtered.length + (filtered.length === 1 ? ' dish' : ' dishes');
+
+        if (filtered.length === 0) {
+          containerEl.innerHTML = '';
+          emptyEl.removeAttribute('hidden');
+          return;
+        }
+        emptyEl.setAttribute('hidden', '');
+
+        const grouped = {};
+        filtered.forEach(function (item) {
+          if (!grouped[item.cat]) grouped[item.cat] = [];
+          grouped[item.cat].push(item);
+        });
+
+        containerEl.innerHTML = '';
+        Object.keys(grouped).forEach(function (catName) {
+          const section = document.createElement('div');
+          section.className = 'flex flex-col gap-gutter-lg';
+
+          const heading = document.createElement('div');
+          heading.className = 'border-b border-outline pb-gutter-sm flex items-baseline justify-between';
+          heading.innerHTML = '<h2 class="font-headline text-headline-lg text-on-surface">' + catName + '</h2>' +
+            '<span class="font-label text-label-sm uppercase text-on-surface-muted">' + grouped[catName].length + ' items</span>';
+          section.appendChild(heading);
+
+          const grid = document.createElement('div');
+          grid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch';
+
+          grouped[catName].forEach(function (item) {
+            const card = document.createElement('article');
+            card.className = 'bg-surface-container-low border border-outline rounded-md overflow-hidden flex flex-col justify-between h-full';
+
+            let mediaHtml = '';
+            if (item.img) {
+              mediaHtml = '<div class="aspect-[16/10] bg-surface-container overflow-hidden"><img src="' + item.img + '" alt="' + item.name + '" class="w-full h-full object-cover"></div>';
+            }
+
+            const tagHtml = item.tag
+              ? '<span class="px-2 py-0.5 bg-accent/20 text-accent-muted rounded-sm font-label text-label-sm uppercase">' + item.tag + '</span>'
+              : '';
+
+            card.innerHTML = mediaHtml +
+              '<div class="p-gutter-lg flex flex-col justify-between gap-gutter-md flex-1">' +
+                '<div class="flex flex-col gap-gutter-xs">' +
+                  '<div class="flex items-start justify-between gap-gutter-sm">' +
+                    '<h3 class="font-headline text-headline-sm text-on-surface">' + item.name + '</h3>' +
+                    '<span class="font-mono text-mono-md text-on-surface tabular-nums shrink-0">PKR ' + item.price.toLocaleString() + '</span>' +
+                  '</div>' +
+                  '<p class="font-body text-body-md text-on-surface-muted text-pretty">' + item.desc + '</p>' +
+                '</div>' +
+                '<div class="pt-gutter-sm border-t border-outline flex items-center justify-between gap-gutter-sm">' +
+                  '<span class="font-label text-label-sm uppercase text-on-surface-muted">Sample Price</span>' +
+                  tagHtml +
+                '</div>' +
+              '</div>';
+
+            grid.appendChild(card);
+          });
+
+          section.appendChild(grid);
+          containerEl.appendChild(section);
+        });
+      }
+
+      searchEl.addEventListener('input', function (e) {
+        searchQuery = e.target.value;
+        renderMenu();
+      });
+
+      renderTabs();
+      renderMenu();
+    })();
+  </script>
+
+
+</body></html>

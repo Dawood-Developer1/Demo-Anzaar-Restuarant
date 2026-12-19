@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the archived Anzaar website into a GitHub Pages-ready directory."""
+"""Build the archived Anzaar website into the configured GitHub Pages directory."""
 
 import argparse
 import re
@@ -41,8 +41,9 @@ def localize_remote_images(html: str) -> str:
             title_match = re.search(r"(?:name|title): '([^']+)'", line)
             if not title_match or title_match.group(1) not in IMAGE_BY_TITLE:
                 raise ValueError(f"No local image mapping for remote image: {line.strip()}")
-            local_path = f"../home/images/{IMAGE_BY_TITLE[title_match.group(1)]}"
+            local_path = f"../images/{IMAGE_BY_TITLE[title_match.group(1)]}"
             line = re.sub(r"https://lh3\.googleusercontent\.com/aida/[^']+", local_path, line)
+        line = re.sub(r"""(["'])images/""", r"\1../images/", line)
         localized_lines.append(line)
     return "".join(localized_lines)
 
@@ -53,6 +54,13 @@ def build_site(archive: Path, output: Path) -> None:
 
     output.mkdir(parents=True, exist_ok=True)
     with ZipFile(archive) as source:
+        image_prefix = f"{ARCHIVE_ROOT}/home_anzaar_restaurant/images/"
+        for image in source.namelist():
+            if image.startswith(image_prefix) and not image.endswith("/"):
+                destination = output / "images" / image.removeprefix(image_prefix)
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                destination.write_bytes(source.read(image))
+
         for source_page, (route, filename) in PAGES.items():
             page_prefix = f"{ARCHIVE_ROOT}/{source_page}"
             html_path = f"{page_prefix}/code.html"
@@ -60,13 +68,6 @@ def build_site(archive: Path, output: Path) -> None:
             target_dir.mkdir(parents=True, exist_ok=True)
             html = source.read(html_path).decode("utf-8")
             (target_dir / filename).write_text(localize_remote_images(html), encoding="utf-8")
-
-            for image in source.namelist():
-                image_prefix = f"{page_prefix}/images/"
-                if image.startswith(image_prefix) and not image.endswith("/"):
-                    destination = target_dir / "images" / image.removeprefix(image_prefix)
-                    destination.parent.mkdir(parents=True, exist_ok=True)
-                    destination.write_bytes(source.read(image))
 
     (output / "index.html").write_text(
         """<!doctype html>
@@ -89,6 +90,6 @@ def build_site(archive: Path, output: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--archive", type=Path, default=Path("stitch_anzaar_luxury_rooftop_dining_website.zip"))
-    parser.add_argument("--output", type=Path, default=Path("dist"))
+    parser.add_argument("--output", type=Path, default=Path("."))
     args = parser.parse_args()
     build_site(args.archive, args.output)
